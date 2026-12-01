@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact et réservation | Freaking Detailer</title>
+  <meta name="description" content="Demandez un rendez-vous chez Freaking Detailer.">
+  <meta property="og:title" content="Contact et réservation | Freaking Detailer">
+  <meta property="og:description" content="Demandez un rendez-vous chez Freaking Detailer.">
+  <meta property="og:image" content="assets/images/logo/logo.jpg">
+  <link rel="icon" href="assets/images/logo/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="entete"></header>
+<main><section class="alt" style="padding-top:9rem"><h1>CONTACT ET RÉSERVATION</h1></section>
+<section class="duo" id="reservation"><div><form id="formulaire" novalidate>
+<label>Nom et prénom<input name="nom"><span class="erreur"></span></label><label>Téléphone<input name="telephone" type="tel"><span class="erreur"></span></label>
+<label class="plein">E-mail<input name="email" type="email"><span class="erreur"></span></label>
+<label>Marque<input name="marque"><span class="erreur"></span></label><label>Modèle<input name="modele"><span class="erreur"></span></label>
+<label>Année<input name="annee" inputmode="numeric"></label><label>Prestation<select name="prestation"></select><span class="erreur"></span></label>
+<label>Date souhaitée<input name="date" type="date"><span class="erreur"></span></label><label>Heure souhaitée<input name="heure" type="time"></label>
+<label class="plein">Message<textarea name="message" rows="4"></textarea></label>
+<button class="btn plein" type="submit">ENVOYER MA DEMANDE</button></form>
+<div id="confirmation" hidden><p>Votre demande est prête. Elle n'est pas encore transmise : envoyez-la par WhatsApp. Le rendez-vous ne sera confirmé qu'après validation par l'entreprise.</p><a class="btn" id="lien-wa" href="#" target="_blank" rel="noopener">ENVOYER PAR WHATSAPP</a></div></div>
+<div id="coord"></div></section></main>
+  <footer id="pied"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
